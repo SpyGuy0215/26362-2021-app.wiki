@@ -1,0 +1,5 @@
+- AUTH!!!!!!!!!!!!
+- USERS
+- Profile Pics
+- Colored Markers
+- Build and distribute (Firebase App Distribution)
